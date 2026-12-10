@@ -24,6 +24,7 @@
         "kind": "custom",
         "location": "left",
         "title": "Manus",
+        "icon": "assets/icon.png",
         "entry": "frontend/main/index.html"
       }
     ],
@@ -34,13 +35,6 @@
         "run": {
           "view": "main"
         }
-      }
-    ],
-    "statusBar": [
-      {
-        "command": "nt-neil.manus.open",
-        "text": "Manus",
-        "tooltip": "Manus: open the view"
       }
     ]
   }
